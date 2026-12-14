@@ -1,0 +1,6 @@
+/**
+ * company
+ */
+public class company {
+
+}

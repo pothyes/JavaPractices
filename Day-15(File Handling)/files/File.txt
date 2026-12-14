@@ -1,0 +1,3 @@
+ID     :  01 
+Name   : Pothyes 
+Salary : 10000

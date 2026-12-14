@@ -1,0 +1,13 @@
+ID         : 01 
+Name       : Pothyes 
+Salary     : 1000 
+Department : IT 
+ID         : 02 
+Name       : Raja 
+Salary     : 1500 
+Department : CSE 
+ID         : 03 
+Name       : Arun 
+Salary     : 7500
+Department : MBA 
+Name       

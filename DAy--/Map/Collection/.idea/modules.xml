@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Collection.iml" filepath="$PROJECT_DIR$/Collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Collections.iml" filepath="$PROJECT_DIR$/Collections/Collections.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital/EmployeeManagementSystem/EmployeeManagementSystem.iml" filepath="$PROJECT_DIR$/hospital/EmployeeManagementSystem/EmployeeManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital/EmployeeManagementSystem/FunctionalInterface/FunctionalInterface.iml" filepath="$PROJECT_DIR$/hospital/EmployeeManagementSystem/FunctionalInterface/FunctionalInterface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HashsetDuplicates/HashsetDuplicates.iml" filepath="$PROJECT_DIR$/HashsetDuplicates/HashsetDuplicates.iml" />
+      <module fileurl="file://$PROJECT_DIR$/compare/compare.iml" filepath="$PROJECT_DIR$/compare/compare.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital/hospital.iml" filepath="$PROJECT_DIR$/hospital/hospital.iml" />
+    </modules>
+  </component>
+</project>

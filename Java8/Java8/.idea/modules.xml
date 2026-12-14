@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Stream/CounterDemo/CounterDemo.iml" filepath="$PROJECT_DIR$/Stream/CounterDemo/CounterDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DateAndTime/DateAndTime.iml" filepath="$PROJECT_DIR$/DateAndTime/DateAndTime.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stream/EmployeeManage/EmployeeManage.iml" filepath="$PROJECT_DIR$/Stream/EmployeeManage/EmployeeManage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FunctianalInterface/FunctianalInterface.iml" filepath="$PROJECT_DIR$/FunctianalInterface/FunctianalInterface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java8.iml" filepath="$PROJECT_DIR$/Java8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stream/Stream.iml" filepath="$PROJECT_DIR$/Stream/Stream.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StreamProject/StreamProject.iml" filepath="$PROJECT_DIR$/StreamProject/StreamProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stream/UserDefinedClassStreamDemo/UserDefinedClassStreamDemo.iml" filepath="$PROJECT_DIR$/Stream/UserDefinedClassStreamDemo/UserDefinedClassStreamDemo.iml" />
+    </modules>
+  </component>
+</project>
